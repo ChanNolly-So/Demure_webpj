@@ -5,19 +5,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Demuré - Product</title>
   
-  
-  
-
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Hina+Mincho&family=Inter:wght@100;400&family=Poppins:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css">
 
+  <style>
+    /* Cart Badge Styles */
+    .cart-icon-wrapper {
+      position: relative;
+      cursor: pointer;
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      background: linear-gradient(135deg, #ed77a2, #db2777);
+      color: white;
+      border-radius: 50%;
+      width: 22px;
+      height: 22px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: bold;
+      box-shadow: 0 2px 8px rgba(237, 119, 162, 0.5);
+    }
+  </style>
 </head>
 <body>
 
-   <header class="header">
+  <header class="header">
     <div class="header-background"></div>
     <div class="header-content">
       <div class="logo">Demuré</div>
@@ -31,19 +52,23 @@
 
       <div class="header-icons">
         <div class="header-icon">
+                  <a href="cart.html" class="header-icon-group cart-icon-wrapper">
+
           <img alt="Search" src="https://c.animaapp.com/sf5Zsg5M/img/icon.svg">
+          <div class="cart-badge" id="cart-badge">0</div>
+          </a>
         </div>
-        <div class="header-icon-group cart-icon-wrapper">
+        <a href="cart.html" class="header-icon-group cart-icon-wrapper">
           <img alt="Cart" src="https://c.animaapp.com/sf5Zsg5M/img/group@2x.png">
-          <!-- Optional cart badge -->
-          <!-- <div class="cart-badge">3</div> -->
-        </div>
+          <div class="cart-badge" id="cart-badge">0</div>
+        </a>
         <div class="header-icon-vector">
           <img alt="User" src="https://c.animaapp.com/sf5Zsg5M/img/vector.svg">
         </div>
       </div>
     </div>
   </header>
+
   <!-- Main Content -->
   <main class="main-content">
 
@@ -68,202 +93,200 @@
       <button class="filter-btn" data-category="hot">Hot Deals</button>
       <button class="filter-btn" data-category="clearance">Clearance</button>
     </div>
-<div class="product-grid" id="product-grid">
-  <!-- Product 1 -->
-  <div class="product-card" onclick="openProductModal(this)"
-       data-name="[SKIN1004] Perfect Moisturizing Suncare"
-       data-brand="SKIN1004"
-       data-price="$10.00"
-       data-image="https://m.media-amazon.com/images/I/51O+G5rNCHL._AC_UF894,1000_QL80_.jpg"
-       data-rating="4.0"
-       data-reviews="3"
-       data-category="skincare new">
-    <div class="product-image-wrapper">
-      <img src="https://m.media-amazon.com/images/I/51O+G5rNCHL._AC_UF894,1000_QL80_.jpg" alt="Perfect Moisturizing Suncare" class="product-image">
-    </div>
-    <div class="product-info">
-      <h3 class="product-name">[SKIN1004] Perfect Moisturizing Suncare</h3>
-      <p class="product-brand">SKIN1004</p>
-      <p class="product-price">$10.00</p>
-    </div>
-  </div>
 
-  <!-- Product 2 -->
-  <div class="product-card" onclick="openProductModal(this)"
-       data-name="Relief Sun Rice + Probiotics"
-       data-brand="Beauty of Joseon"
-       data-price="$16.00"
-       data-image="http://www.clinikally.com/cdn/shop/files/a2_1.jpg?v=1715952506"
-       data-rating="4.8"
-       data-reviews="12"
-       data-category="skincare new">
-    <div class="product-image-wrapper">
-      <img src="http://www.clinikally.com/cdn/shop/files/a2_1.jpg?v=1715952506" alt="Relief Sun" class="product-image">
-    </div>
-    <div class="product-info">
-      <h3 class="product-name">Relief Sun Rice + Probiotics</h3>
-      <p class="product-brand">Beauty of Joseon</p>
-      <p class="product-price">$16.00</p>
-    </div>
-  </div>
+    <div class="product-grid" id="product-grid">
+      <!-- Product 1 -->
+      <div class="product-card" onclick="openProductModal(this)"
+           data-name="[SKIN1004] Perfect Moisturizing Suncare"
+           data-brand="SKIN1004"
+           data-price="10.00"
+           data-image="https://m.media-amazon.com/images/I/51O+G5rNCHL._AC_UF894,1000_QL80_.jpg"
+           data-rating="4.0"
+           data-reviews="3"
+           data-category="skincare new">
+        <div class="product-image-wrapper">
+          <img src="https://m.media-amazon.com/images/I/51O+G5rNCHL._AC_UF894,1000_QL80_.jpg" alt="Perfect Moisturizing Suncare" class="product-image">
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">[SKIN1004] Perfect Moisturizing Suncare</h3>
+          <p class="product-brand">SKIN1004</p>
+          <p class="product-price">$10.00</p>
+        </div>
+      </div>
 
-  <!-- Product 3 -->
-  <div class="product-card" onclick="openProductModal(this)"
-       data-name="Seoul 1988"
-       data-brand="K-Secret"
-       data-price="$12.00"
-       data-image="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg"
-       data-rating="4.7"
-       data-reviews="8"
-       data-category="skincare">
-    <div class="product-image-wrapper">
-      <img src="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg" alt="Liquid Blush" class="product-image">
+      <!-- Product 2 -->
+      <div class="product-card" onclick="openProductModal(this)"
+           data-name="Relief Sun Rice + Probiotics"
+           data-brand="Beauty of Joseon"
+           data-price="16.00"
+           data-image="http://www.clinikally.com/cdn/shop/files/a2_1.jpg?v=1715952506"
+           data-rating="4.8"
+           data-reviews="12"
+           data-category="skincare new">
+        <div class="product-image-wrapper">
+          <img src="http://www.clinikally.com/cdn/shop/files/a2_1.jpg?v=1715952506" alt="Relief Sun" class="product-image">
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Relief Sun Rice + Probiotics</h3>
+          <p class="product-brand">Beauty of Joseon</p>
+          <p class="product-price">$16.00</p>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card" onclick="openProductModal(this)"
+           data-name="Seoul 1988"
+           data-brand="K-Secret"
+           data-price="12.00"
+           data-image="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg"
+           data-rating="4.7"
+           data-reviews="8"
+           data-category="skincare">
+        <div class="product-image-wrapper">
+          <img src="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg" alt="Seoul 1988" class="product-image">
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Seoul 1988</h3>
+          <p class="product-brand">K-Secret</p>
+          <p class="product-price">$12.00</p>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card" onclick="openProductModal(this)"
+           data-name="Soft Pinch Liquid Blush"
+           data-brand="Phka"
+           data-price="10.00"
+           data-image="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175"
+           data-rating="4.7"
+           data-reviews="8"
+           data-category="local">
+        <div class="product-image-wrapper">
+          <img src="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175" alt="Phka Blush" class="product-image">
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Soft Pinch Liquid Blush</h3>
+          <p class="product-brand">Phka</p>
+          <p class="product-price">$10.00</p>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card" onclick="openProductModal(this)"
+           data-name="Soft Pinch Liquid Blush"
+           data-brand="Rare Beauty"
+           data-price="23.00"
+           data-image="https://i.pinimg.com/736x/57/23/0a/57230a097ccdbab556fe1c29564d789c.jpg"
+           data-rating="4.7"
+           data-reviews="8"
+           data-category="makeup hot">
+        <div class="product-image-wrapper">
+          <img src="https://i.pinimg.com/736x/57/23/0a/57230a097ccdbab556fe1c29564d789c.jpg" alt="Rare Beauty Blush" class="product-image">
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Soft Pinch Liquid Blush</h3>
+          <p class="product-brand">Rare Beauty</p>
+          <p class="product-price">$23.00</p>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card" onclick="openProductModal(this)"
+           data-name="4 in 1"
+           data-brand="Anua"
+           data-price="30.00"
+           data-image="https://i.pinimg.com/1200x/4d/97/cb/4d97cb52c0718d1183b079ece4c950c3.jpg"
+           data-rating="4.7"
+           data-reviews="8"
+           data-category="hot">
+        <div class="product-image-wrapper">
+          <img src="https://i.pinimg.com/1200x/4d/97/cb/4d97cb52c0718d1183b079ece4c950c3.jpg" alt="Anua 4 in 1" class="product-image">
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">4 in 1</h3>
+          <p class="product-brand">Anua</p>
+          <p class="product-price">$30.00</p>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product-card" onclick="openProductModal(this)"
+           data-name="Seoul 1988"
+           data-brand="K-Secret"
+           data-price="12.00"
+           data-image="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg"
+           data-rating="4.7"
+           data-reviews="8"
+           data-category="skincare">
+        <div class="product-image-wrapper">
+          <img src="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg" alt="Seoul 1988" class="product-image">
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Seoul 1988</h3>
+          <p class="product-brand">K-Secret</p>
+          <p class="product-price">$12.00</p>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-card" onclick="openProductModal(this)"
+           data-name="Soft Pinch Liquid Blush"
+           data-brand="Phka"
+           data-price="10.00"
+           data-image="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175"
+           data-rating="4.7"
+           data-reviews="8"
+           data-category="local">
+        <div class="product-image-wrapper">
+          <img src="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175" alt="Phka Blush" class="product-image">
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Soft Pinch Liquid Blush</h3>
+          <p class="product-brand">Phka</p>
+          <p class="product-price">$10.00</p>
+        </div>
+      </div>
+
+      <!-- Product 9 -->
+      <div class="product-card" onclick="openProductModal(this)"
+           data-name="Seoul 1988"
+           data-brand="K-Secret"
+           data-price="12.00"
+           data-image="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg"
+           data-rating="4.7"
+           data-reviews="8"
+           data-category="skincare">
+        <div class="product-image-wrapper">
+          <img src="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg" alt="Seoul 1988" class="product-image">
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Seoul 1988</h3>
+          <p class="product-brand">K-Secret</p>
+          <p class="product-price">$12.00</p>
+        </div>
+      </div>
+
+      <!-- Product 10 -->
+      <div class="product-card" onclick="openProductModal(this)"
+           data-name="Soft Pinch Liquid Blush"
+           data-brand="Phka"
+           data-price="10.00"
+           data-image="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175"
+           data-rating="4.7"
+           data-reviews="8"
+           data-category="local">
+        <div class="product-image-wrapper">
+          <img src="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175" alt="Phka Blush" class="product-image">
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Soft Pinch Liquid Blush</h3>
+          <p class="product-brand">Phka</p>
+          <p class="product-price">$10.00</p>
+        </div>
+      </div>
     </div>
-    <div class="product-info">
-      <h3 class="product-name">Seoul 1988</h3>
-      <p class="product-brand">K-Secret</p>
-      <p class="product-price">$12.00</p>
-    </div>
-  </div>
-  
-  <!-- Product 4 -->
-  <div class="product-card" onclick="openProductModal(this)"
-       data-name="Soft Pinch Liquid Blush"
-       data-brand="Pkha"
-       data-price="$10.00"
-       data-image="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175"
-       data-rating="4.7"
-       data-reviews="8"
-       data-category="local">
-    <div class="product-image-wrapper">
-      <img src="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175" alt="Liquid Blush" class="product-image">
-    </div>
-    <div class="product-info">
-      <h3 class="product-name">Soft Pinch Liquid Blush</h3>
-      <p class="product-brand">Phka</p>
-      <p class="product-price">$10.00</p>
-    </div>
-  </div>
-  
-  <!-- Product 5 -->
-  <div class="product-card" onclick="openProductModal(this)"
-       data-name="Soft Pinch Liquid Blush"
-       data-brand="Rare Beauty"
-       data-price="$23.00"
-       data-image="https://i.pinimg.com/736x/57/23/0a/57230a097ccdbab556fe1c29564d789c.jpg"
-       data-rating="4.7"
-       data-reviews="8"
-       data-category="makeup hot">
-    <div class="product-image-wrapper">
-      <img src="https://i.pinimg.com/736x/57/23/0a/57230a097ccdbab556fe1c29564d789c.jpg" alt="Liquid Blush" class="product-image">
-    </div>
-    <div class="product-info">
-      <h3 class="product-name">Soft Pinch Liquid Blush</h3>
-      <p class="product-brand">Rare Beauty</p>
-      <p class="product-price">$23.00</p>
-    </div>
-  </div>
-  
-  <!-- Product 6 -->
-  <div class="product-card" onclick="openProductModal(this)"
-       data-name="4 in 1"
-       data-brand="Anua"
-       data-price="$30.00"
-       data-image="https://i.pinimg.com/1200x/4d/97/cb/4d97cb52c0718d1183b079ece4c950c3.jpg"
-       data-rating="4.7"
-       data-reviews="8"
-       data-category="hot">
-    <div class="product-image-wrapper">
-      <img src="https://i.pinimg.com/1200x/4d/97/cb/4d97cb52c0718d1183b079ece4c950c3.jpg" alt="Liquid Blush" class="product-image">
-    </div>
-    <div class="product-info">
-      <h3 class="product-name">4 in 1</h3>
-      <p class="product-brand">Anua</p>
-      <p class="product-price">$30.00</p>
-    </div>
-  </div>
-  
-  <!-- Product 3 -->
-  <div class="product-card" onclick="openProductModal(this)"
-       data-name="Seoul 1988"
-       data-brand="K-Secret"
-       data-price="$12.00"
-       data-image="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg"
-       data-rating="4.7"
-       data-reviews="8"
-       data-category="skincare">
-    <div class="product-image-wrapper">
-      <img src="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg" alt="Liquid Blush" class="product-image">
-    </div>
-    <div class="product-info">
-      <h3 class="product-name">Seoul 1988</h3>
-      <p class="product-brand">K-Secret</p>
-      <p class="product-price">$12.00</p>
-    </div>
-  </div>
-  
-  <!-- Product 4 -->
-  <div class="product-card" onclick="openProductModal(this)"
-       data-name="Soft Pinch Liquid Blush"
-       data-brand="Pkha"
-       data-price="$10.00"
-       data-image="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175"
-       data-rating="4.7"
-       data-reviews="8"
-       data-category="local">
-    <div class="product-image-wrapper">
-      <img src="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175" alt="Liquid Blush" class="product-image">
-    </div>
-    <div class="product-info">
-      <h3 class="product-name">Soft Pinch Liquid Blush</h3>
-      <p class="product-brand">Phka</p>
-      <p class="product-price">$10.00</p>
-    </div>
-  </div>
-  
-  <!-- Product 3 -->
-  <div class="product-card" onclick="openProductModal(this)"
-       data-name="Seoul 1988"
-       data-brand="K-Secret"
-       data-price="$12.00"
-       data-image="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg"
-       data-rating="4.7"
-       data-reviews="8"
-       data-category="skincare">
-    <div class="product-image-wrapper">
-      <img src="https://i.pinimg.com/736x/fa/e9/dc/fae9dc3085ac7d2a791632c6e5e0a19a.jpg" alt="Liquid Blush" class="product-image">
-    </div>
-    <div class="product-info">
-      <h3 class="product-name">Seoul 1988</h3>
-      <p class="product-brand">K-Secret</p>
-      <p class="product-price">$12.00</p>
-    </div>
-  </div>
-  
-  <!-- Product 4 -->
-  <div class="product-card" onclick="openProductModal(this)"
-       data-name="Soft Pinch Liquid Blush"
-       data-brand="Pkha"
-       data-price="$10.00"
-       data-image="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175"
-       data-rating="4.7"
-       data-reviews="8"
-       data-category="local">
-    <div class="product-image-wrapper">
-      <img src="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/487448761_122197788332057995_3247528592596209142_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEiRDpXftNIVsgKiiiF7OnKrNRraZ2SfRis1GtpnZJ9GDsVsV3Sokwi8RtKpz99QYOh4tb_WAO2l-2FTQCh3HGB&_nc_ohc=4zFAT7xtFpEQ7kNvwEGWkE2&_nc_oc=AdncJRM-_5sE_zTgt7NxQPImRIiqXBYIO5W-D3opIKrUjYRpuGKdqUxoLH-OtUXswWE&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=vorJ-F4fksSOi1v4GJ9toA&oh=00_AfnEQX-5wnoLn62YW0JwLsuh82FxNEHJgL4pqktUR9N02A&oe=6953A175" alt="Liquid Blush" class="product-image">
-    </div>
-    <div class="product-info">
-      <h3 class="product-name">Soft Pinch Liquid Blush</h3>
-      <p class="product-brand">Phka</p>
-      <p class="product-price">$10.00</p>
-    </div>
-  </div>
-  
- 
-  <!-- Add more cards the same way -->
-</div>
   </main>
-  
+
   <!-- Footer -->
   <footer class="footer">
     <div class="footer-background"></div>
@@ -302,63 +325,193 @@
       </div>
     </div>
   </footer>
-<!-- Product Detail Modal -->
- 
-<div id="product-modal" class="modal">
-  <div class="modal-overlay" onclick="closeProductModal()"></div>
-  <div class="modal-content">
-    <span class="modal-close" onclick="closeProductModal()">x</span>
-    
-    <div class="modal-grid">
-      <div class="modal-image">
-        <img id="modal-img" src="" alt="Product image">
-      </div>
+
+  <!-- Product Detail Modal -->
+  <div id="product-modal" class="modal">
+    <div class="modal-overlay" onclick="closeProductModal()"></div>
+    <div class="modal-content">
+      <span class="modal-close" onclick="closeProductModal()">x</span>
       
-      <div class="modal-details">
-        <h2 id="modal-name"></h2>
-        <div class="modal-rating">
-          <span id="modal-stars">★★★★☆</span> <span id="modal-reviews-text">(3 Reviews)</span>
-        </div>
-        <p id="modal-price" class="modal-price"></p>
-        
-        <p class="modal-bought">20 people buy this</p>
-        
-        <div class="modal-quantity">
-          <label>Quantity</label>
-          <div class="quantity-controls">
-            <button type="button" onclick="quantityChange(-1)">-</button>
-            <input type="text" id="modal-quantity" value="1" readonly>
-            <button type="button" onclick="quantityChange(1)">+</button>
-          </div>
+      <div class="modal-grid">
+        <div class="modal-image">
+          <img id="modal-img" src="" alt="Product image">
         </div>
         
-        <div class="modal-actions">
-          <button class="add-cart">Add to Cart</button>
-          <button class="buy-now">Buy Now</button>
-        </div>
-        
-        <div class="modal-reviews-section">
-          <h3>Reviews • Details</h3>
-          <div class="reviews-summary">
-            <span class="big-rating">4.0 ★</span>
-            <p>All Reviews (3)</p>
+        <div class="modal-details">
+          <h2 id="modal-name"></h2>
+          <div class="modal-rating">
+            <span id="modal-stars">★★★★☆</span> <span id="modal-reviews-text">(3 Reviews)</span>
           </div>
-          <div class="review">
-            <div class="stars">★★★★★</div>
-            <p>Make my skin moisture</p>
-            <p class="user">Anonymous User • 12/08/2023</p>
+          <p id="modal-price" class="modal-price"></p>
+          
+          <p class="modal-bought">20 people buy this</p>
+          
+          <div class="modal-quantity">
+            <label>Quantity</label>
+            <div class="quantity-controls">
+              <button type="button" onclick="quantityChange(-1)">-</button>
+              <input type="text" id="modal-quantity" value="1" readonly>
+              <button type="button" onclick="quantityChange(1)">+</button>
+            </div>
           </div>
-          <div class="review">
-            <div class="stars">★★★★☆</div>
-            <p>Good quality</p>
-            <p class="user">Anonymous User • 09/12/2023</p>
+          
+          <div class="modal-actions">
+            <button class="add-cart" onclick="addToCart()">Add to Cart</button>
+            <button class="buy-now" onclick="buyNow()">Buy Now</button>
           </div>
-          <button class="add-comment">Add comment...</button>
+          
+          <div class="modal-reviews-section">
+            <h3>Reviews • Details</h3>
+            <div class="reviews-summary">
+              <span class="big-rating">4.0 ★</span>
+              <p>All Reviews (3)</p>
+            </div>
+            <div class="review">
+              <div class="stars">★★★★★</div>
+              <p>Make my skin moisture</p>
+              <p class="user">Anonymous User • 12/08/2023</p>
+            </div>
+            <div class="review">
+              <div class="stars">★★★★☆</div>
+              <p>Good quality</p>
+              <p class="user">Anonymous User • 09/12/2023</p>
+            </div>
+            <button class="add-comment">Add comment...</button>
+          </div>
         </div>
       </div>
     </div>
   </div>
-</div>
-  <script src="script.js"></script>
+ <script>
+    // ==================== YOUR ORIGINAL SCRIPT ====================
+    document.addEventListener('DOMContentLoaded', () => {
+      // Update cart badge on load
+      updateCartBadge();
+      
+      const searchInput = document.getElementById('search-input');
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const productCards = document.querySelectorAll('.product-card');
+
+      let activeCategory = 'all';
+
+      // Update active filter button
+      const setActiveButton = (category) => {
+        filterButtons.forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.category === category);
+        });
+      };
+
+      // Main filter function
+      const applyFilters = () => {
+        const query = searchInput.value.trim().toLowerCase();
+
+        productCards.forEach(card => {
+          const categories = card.dataset.category.split(' ');
+          const name = card.querySelector('.product-name').textContent.toLowerCase();
+          const brand = card.querySelector('.product-brand').textContent.toLowerCase();
+
+          const matchesCategory = activeCategory === 'all' || categories.includes(activeCategory);
+          const matchesSearch = query === '' || name.includes(query) || brand.includes(query);
+
+          card.classList.toggle('hidden', !(matchesCategory && matchesSearch));
+        });
+      };
+
+      // Category button clicks
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.category;
+          setActiveButton(activeCategory);
+          applyFilters();
+        });
+      });
+
+      // Live search
+      searchInput.addEventListener('input', applyFilters);
+
+      // Initial filter
+      applyFilters();
+    });
+
+    let quantity = 1;
+    let currentProduct = null;
+
+    function openProductModal(card) {
+      // Store current product data
+      currentProduct = {
+        name: card.dataset.name,
+        brand: card.dataset.brand,
+        price: parseFloat(card.dataset.price),
+        image: card.dataset.image
+      };
+
+      document.getElementById('modal-name').textContent = card.dataset.name || 'Product Name';
+      document.getElementById('modal-price').textContent = '$' + currentProduct.price.toFixed(2);
+      document.getElementById('modal-img').src = card.dataset.image || '';
+      document.getElementById('modal-reviews-text').textContent = `(${card.dataset.reviews || '0'} Reviews)`;
+
+      quantity = 1;
+      document.getElementById('modal-quantity').value = quantity;
+
+      document.getElementById('product-modal').classList.add('active');
+    }
+
+    function closeProductModal() {
+      document.getElementById('product-modal').classList.remove('active');
+    }
+
+    function quantityChange(change) {
+      quantity += change;
+      if (quantity < 1) quantity = 1;
+      document.getElementById('modal-quantity').value = quantity;
+    }
+
+    // ==================== CART FUNCTIONS ====================
+    function getCart() {
+      const saved = localStorage.getItem('demure_cart');
+      return saved ? JSON.parse(saved) : [];
+    }
+
+    function saveCart(cart) {
+      localStorage.setItem('demure_cart', JSON.stringify(cart));
+    }
+
+    function updateCartBadge() {
+      const cart = getCart();
+      const badge = document.getElementById('cart-badge');
+      const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+      badge.textContent = totalItems;
+      badge.style.display = totalItems > 0 ? 'flex' : 'none';
+    }
+
+    function addToCart() {
+      if (!currentProduct) return;
+      
+      const cart = getCart();
+      const existingItem = cart.find(item => item.name === currentProduct.name);
+      
+      if (existingItem) {
+        existingItem.
+quantity += quantity;
+      } else {
+        cart.push({
+          name: currentProduct.name,
+          brand: currentProduct.brand,
+          price: currentProduct.price,
+          image: currentProduct.image,
+          quantity: quantity
+        });
+      }
+      
+      saveCart(cart);
+      updateCartBadge();
+      alert('Added to cart!');
+    }
+
+    function buyNow() {
+      addToCart();
+      window.location.href = '../cart.html';
+    }
+</script>
 </body>
 </html>
